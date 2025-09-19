@@ -1,0 +1,11 @@
+{
+  "name": "firmador-http-wrapper",
+  "version": "1.0.0",
+  "description": "HTTP wrapper for a Java XML signer (XAdES-BES). Deployable in Easypanel.",
+  "main": "server.js",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
